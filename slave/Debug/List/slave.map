@@ -1,0 +1,34 @@
+RAM Allocation [bytes]
+Variable                                                                          Address   Size
+------------------------------------------------------------------------------------------------
+msg                                                                               0x0260      16
+_base_y                                                                           0x0270       4
+
+EEPROM Allocation [bytes]
+Variable                                                                          Address   Size
+------------------------------------------------------------------------------------------------
+
+Register Allocation
+Variable                                                                          Register  Size
+------------------------------------------------------------------------------------------------
+_lcd_x                                                                            R5           1
+_lcd_y                                                                            R4           1
+_lcd_maxx                                                                         R7           1
+
+FLASH Allocation [words]
+Function                                                                          Address   Size
+------------------------------------------------------------------------------------------------
+lcd_show_G000                                                                     0x0006B     33
+main                                                                              0x0008C     28
+_lcd_write_nibble_G101                                                            0x000A8     20
+_lcd_write_data                                                                   0x000BC     12
+lcd_gotoxy                                                                        0x000C8     13
+lcd_clear                                                                         0x000D5     12
+lcd_putchar                                                                       0x000E1     21
+lcd_puts                                                                          0x000F6     17
+lcd_init                                                                          0x00107     46
+put_buff_G102                                                                     0x00135     64
+_print_G102                                                                       0x00175    308
+sprintf                                                                           0x002A9     52
+strlen                                                                            0x002DD     12
+strlenf                                                                           0x002E9     13
